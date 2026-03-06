@@ -1,0 +1,50 @@
+body{
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(135deg,#6a5acd,#9370db);
+  color:white;
+  padding-top:100px;
+}
+
+#weather{
+  background:rgba(255,255,255,0.2);
+  padding:20px;
+  border-radius:10px;
+  display:inline-block;
+}
+
+.search-section{
+    margin-bottom:20px;
+    display:flex;
+    gap:10px;
+}
+
+#cityInput{
+    padding:10px;
+    font-size:16px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+#cityInput:focus{
+    outline:none;
+    border-color:#0077ff;
+}
+
+#searchBtn{
+    padding:10px 15px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#searchBtn:hover{
+    background:#005ecc;
+}
+
+.error{
+    color:red;
+    margin-top:10px;
+}
